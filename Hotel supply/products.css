@@ -1,0 +1,104 @@
+/* Services section styles */
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  line-height: 1.3;
+}
+
+/* Xizmatlar kartalari konteyneri */
+.services {
+  padding-top: 0;      /* yuqoridagi bo‘sh joyni yo‘qotadi */
+  margin-top: -2000px;   /* butun bo‘limni tepaga ko‘taradi */
+}
+.services_cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Service Section */
+   .services {
+    transform: translateY(300px);
+   }
+ 
+
+.service-card {
+  background-color: #f8faff;
+  width: calc(33.333% - 20px);
+  padding: 40px 25px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  text-align: center;
+  border-radius: 50px;
+}
+
+.service-card_icon {
+  width: 80px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.service-card_title {
+  color: #05364d;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.service-card_description {
+  font-size: 14px;
+  line-height: 24px;
+  color: #797979;
+  margin-bottom: 20px;
+}
+
+.service-card_link {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #05364d;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+/* Hover effekti */
+.service-card:hover {
+  background-color: rgba(4, 88, 17, 0.884);
+}
+
+.service-card:hover .service-card_title,
+.service-card:hover .service-card_description,
+.service-card:hover .service-card_link {
+  color: #fff;
+}
+
+.service-card:hover .service-card_link {
+  border-bottom: 2px solid #fff;
+}
+
+/* RESPONSIVE QISMI */
+@media (max-width: 992px) {
+  .service-card {
+    width: calc(50% - 15px);
+  }
+}
+
+@media (max-width: 600px) {
+  .service-card {
+    width: 100%;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+}
+/*/Service section*/
+
+.footer {
+    transform: translateY(300px); /* pastga 300px suradi */
+}
